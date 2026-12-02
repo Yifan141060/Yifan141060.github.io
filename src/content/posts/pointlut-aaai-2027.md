@@ -1,30 +1,31 @@
 ---
 author: 王一凡 (Yifan Wang)
 pubDatetime: 2026-10-25T13:45:00Z
-title: "【研究进展】基于生成式 AI 的视频 3D 参数场预测与可控变换"
-slug: generative-ai-video-3d-parameter-field-aaai-2027
+title: "【论文录用】PointLUT: Point-Conditioned Flow Matching for 3D LUT-Based Photorealistic Style Transfer"
+slug: pointlut-point-conditioned-flow-matching-aaai-2027
 featured: true
 draft: false
 tags:
   - Style-Transfer
   - Flow-Matching
   - AAAI
-description: "成果已投稿至人工智能顶级会议 AAAI 2027，目前正处于审稿阶段。"
+description: "本文已被人工智能顶级会议 AAAI 2027 (CCF A) 正式录用。提出 Point-Conditioned Flow Matching 方法，实现基于 3D LUT 的写实风格迁移。"
 ---
 
-## 📣 研究简介
+## 📣 成果公告
 
-针对传统视频生成模型在移动端部署时面临的**算力开销大、时序闪烁及几何畸变**等行业瓶颈，本研究提出了可控生成算法，在隐空间中生成控制整体色彩映射的三维参数场（3DLUT）。
+很高兴我们的研究成果 **PointLUT** 被 **AAAI 2027** 正式录用！
 
-- **当前状态**：**AAAI 2027 审稿中 (Rebuttal 准备中)**
-- **核心技术**：3D 参数空间生成
+- **作者信息**：**王一凡**，荣耀影像算法团队
+- **核心技术**：Flow Matching / Disentangled Representation Learning / Photorealistic Style Transfer
 
 ---
 
-> [!NOTE] 阶段说明
-> 待 Rebuttal 流程与最终录用结果公布后，本仓库将第一时间同步更新独立的论文项目展示页与专利布局细节。
+> [!INFO] 论文项目主页制作中
+> 独立的论文项目主页（Project Page）与海报（Poster）正在制作中，后续将完整公开论文 PDF、网络架构图及相关资源。
 
-### 🔗 资源链接
+### 🔗 资源链接 (Coming Soon)
 
-- 📄 **[论文项目主页 (Project Page)]** (Rebuttal 结束后正式开放)
+- 📄 **[论文项目主页 (Project Page)]** (链接即将上线)
+- 🖼️ **[论文海报 (Poster)]** (即将发布)
 

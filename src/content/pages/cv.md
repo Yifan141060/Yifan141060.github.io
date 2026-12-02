@@ -19,7 +19,8 @@ description: "王一凡的学术成果与工业界履历清单"
 
 ## 📝 一作论文
 
-* **[NeurIPS 2026]** StatLUT: Statistical Feature-Driven Multimodal 3D LUT Generation for Photorealistic Style Transfer. (Poster, CCF A).
+* **[AAAI 2027]** PointLUT: Point-Conditioned Flow Matching for 3D LUT-Based Photorealistic Style Transfer. (CCF A).
+* **[NeurIPS 2026]** StatLUT: Statistical Feature-Driven Multimodal 3D LUT Generation for Photorealistic Style Transfer. (CCF A).
 * **[Pattern Recognition 2024]**  Self-supervised local rotation-stable descriptors for 3D ultrasound registration using translation equivariant FCN. (CCF B, SCI, 1区).
 * **[CBM 2023]** Multimodal registration of ultrasound and MR images using weighted self-similarity structure vector. *Computers in Biology and Medicine* (SCI, 1区).
 * **[PMB 2023]** Adaptive tetrahedral interpolation for reconstruction of uneven freehand 3D ultrasound. *Physics in Medicine and Biology* (SCI 3区).

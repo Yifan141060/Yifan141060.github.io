@@ -21,11 +21,12 @@ description: "本文已被人工智能顶级会议 NeurIPS 2026 (CCF A) 正式�
 
 ---
 
-> [!INFO] 论文项目主页制作中
-> 目前独立的论文项目主页（Project Page）正在紧张制作中。后续将完整公开论文 PDF、网络架构图、系统演示视频及商用级效果对比 Demo。
+> [!INFO] 论文项目主页
+> 独立的论文项目主页（Project Page）已上线，可查看论文详细信息和演示效果。
 
-### 🔗 资源链接 (Coming Soon)
+### 🔗 资源链接
 
-- 📄 **[论文项目主页 (Project Page)]** (链接即将上线)
-- 💻 **[GitHub 官方代码仓库]** (即将开源)
+- 📄 **[论文项目主页 (Project Page)](https://yifan141060.github.io/StatLUT/)**
+- 📑 **[arXiv 论文预印本](https://arxiv.org/abs/2607.08227)**
+- 💻 **[GitHub 官方代码仓库]** (待内部审核后公开)
 
