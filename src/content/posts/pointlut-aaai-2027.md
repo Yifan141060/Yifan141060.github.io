@@ -1,6 +1,6 @@
 ---
 author: 王一凡 (Yifan Wang)
-pubDatetime: 2026-10-25T13:45:00Z
+pubDatetime: 2026-12-02T13:45:00Z
 title: "【论文录用】PointLUT: Point-Conditioned Flow Matching for 3D LUT-Based Photorealistic Style Transfer"
 slug: pointlut-point-conditioned-flow-matching-aaai-2027
 featured: true
